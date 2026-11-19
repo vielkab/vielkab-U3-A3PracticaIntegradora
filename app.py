@@ -3,6 +3,8 @@ from flask import Flask, jsonify, request
 import sqlite3
 from pathlib import Path
 
+import utils.transport
+import utils.session
 app = Flask(__name__)
 DB_PATH = Path(__file__).with_name("practica.db")
 API_KEY = "API_KEY_DEMO_NO_USAR_EN_PRODUCCION"
