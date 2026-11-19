@@ -6,6 +6,8 @@ import os
 import sqlite3
 from pathlib import Path
 
+import utils.transport
+import utils.session
 load_dotenv()
 
 app = Flask(__name__)
